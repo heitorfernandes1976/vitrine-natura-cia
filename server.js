@@ -23,7 +23,7 @@ function requireAdminAuth(req, res, next) {
 
   const header = req.headers.authorization || '';
   if (!header.startsWith('Basic ')) {
-    res.set('WWW-Authenticate', 'Basic realm="Admin Loja Natura"');
+    res.set('WWW-Authenticate', 'Basic realm="Admin Vitrine Natura & Cia"');
     return res.status(401).send('Autenticação necessária.');
   }
 
@@ -33,7 +33,7 @@ function requireAdminAuth(req, res, next) {
   const pass = sep >= 0 ? decoded.slice(sep + 1) : '';
 
   if (!safeEqual(user, adminUser) || !safeEqual(pass, adminPass)) {
-    res.set('WWW-Authenticate', 'Basic realm="Admin Loja Natura"');
+    res.set('WWW-Authenticate', 'Basic realm="Admin Vitrine Natura & Cia"');
     return res.status(401).send('Credenciais inválidas.');
   }
 
@@ -119,5 +119,5 @@ app.get('/admin/products/delete/:id', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Loja Natura rodando na porta ${PORT}`);
+  console.log(`Vitrine Natura & Cia rodando na porta ${PORT}`);
 });

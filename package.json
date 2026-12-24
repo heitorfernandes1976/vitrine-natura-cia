@@ -1,7 +1,7 @@
 {
-  "name": "loja-natura-nova",
+  "name": "vitrine-natura-cia",
   "version": "1.0.0",
-  "description": "Loja Virtual Natura Tododia com Dashboard Administrativo",
+  "description": "Vitrine Natura & Cia - Loja Virtual com Dashboard Administrativo",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
