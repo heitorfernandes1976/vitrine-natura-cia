@@ -5,32 +5,42 @@ const dbFilePath = path.resolve(__dirname, 'database.json');
 const usePostgres = Boolean(process.env.DATABASE_URL);
 
 const initialProducts = [
-  { name: 'Chá de Camomila e Lavanda', category: 'sabonetes', description: 'Sabonete em barra puro vegetal que perfuma e cuida da sua pele. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 4, image: '/images/sabonete.jpg' },
-  { name: 'Alecrim e Sálvia', category: 'sabonetes', description: 'Sabonete em barra puro vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 3, image: '/images/sabonete.jpg' },
-  { name: 'Flor de Gengibre e Tangerina', category: 'sabonetes', description: 'Sabonete em barra energizante cremoso. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/sabonete.jpg' },
-  { name: 'Manga e Água de Coco', category: 'sabonetes', description: 'Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/sabonete.jpg' },
-  { name: 'Acerola e Hibisco', category: 'sabonetes', description: 'Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/sabonete.jpg' },
-  { name: 'Algodão', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 2, image: '/images/sabonete.jpg' },
-  { name: 'Néctar de Mel', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 1, image: '/images/sabonete.jpg' },
-  { name: 'Caramelo Salgado', category: 'sabonetes', description: 'Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.', price: 34.90, stock: 1, image: '/images/sabonete.jpg' },
-  { name: 'Pistache em Creme', category: 'sabonetes', description: 'Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.', price: 34.90, stock: 1, image: '/images/sabonete.jpg' },
-  { name: 'Macadâmia', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 1, image: '/images/sabonete.jpg' },
-  { name: 'Body Splash Algodão', category: 'bodysplash', description: 'Body splash suave e confortável com notas florais. Frasco de 200 ml.', price: 96.90, stock: 3, image: '/images/bodysplash.jpg' },
-  { name: 'Body Splash Macadâmia', category: 'bodysplash', description: 'Body splash marcante e envolvente com toque cítrico. 200 ml.', price: 96.90, stock: 2, image: '/images/bodysplash.jpg' },
-  { name: 'Body Splash Morango e Baunilha Dourada', category: 'bodysplash', description: 'Body splash irresistível com notas adocicadas. 200 ml.', price: 96.90, stock: 1, image: '/images/bodysplash.jpg' },
-  { name: 'Sabonete Líquido Manga Rosa e Água de Coco', category: 'liquido', description: 'Sabonete líquido em gel para o corpo. 300 ml.', price: 50.90, stock: 2, image: '/images/liquido.jpg' },
-  { name: 'Sabonete Líquido Cereja e Avelã', category: 'liquido', description: 'Sabonete líquido em gel para o corpo. 300 ml.', price: 50.90, stock: 1, image: '/images/liquido.jpg' },
-  { name: 'Desodorante Roll-on Pele Uniforme', category: 'desodorantes', description: 'Desodorante antitranspirante roll-on 72h. 70 ml.', price: 29.90, stock: 3, image: '/images/rollon.jpg' },
-  { name: 'Desodorante Roll-on Erva Doce', category: 'desodorantes', description: 'Desodorante antitranspirante roll-on 72h. 70 ml.', price: 29.90, stock: 10, image: '/images/rollon.jpg' },
-  { name: 'Hidratante Macadâmia', category: 'hidratantes', description: 'Creme para o corpo com nutrição prebiótica. 400 ml.', price: 78.90, stock: 3, image: '/images/hidratante.jpg' },
-  { name: 'Hidratante Morango e Baunilha Dourada', category: 'hidratantes', description: 'Creme para o corpo com nutrição prebiótica. 400 ml.', price: 78.90, stock: 2, image: '/images/hidratante.jpg' },
-  { name: 'Águas Lavanda', category: 'aguas', description: 'Desodorante colônia Natura Águas Lavanda. 170 ml.', price: 119.90, stock: 2, image: '/images/aguas.jpg' },
-  { name: 'Águas Lírio', category: 'aguas', description: 'Desodorante colônia Natura Águas Lírio. 170 ml.', price: 119.90, stock: 2, image: '/images/aguas.jpg' },
-  { name: 'Ekos Frescor Maracujá', category: 'perfumaria', description: 'Frescor com aromático de maracujá. 150 ml.', price: 129.90, stock: 2, image: '/images/perfume.jpg' },
-  { name: 'Kaiak Tradicional Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Tradicional. 100 ml.', price: 189.90, stock: 3, image: '/images/perfume.jpg' },
-  { name: 'Colônia Natura Homem', category: 'perfumaria', description: 'Desodorante colônia masculino Natura Homem. 100 ml.', price: 214.90, stock: 1, image: '/images/perfume.jpg' },
-  { name: 'Hidratante Ekos Castanha 200 ml', category: 'hidratantes', description: 'Creme para o corpo. Potência antirressecamento. 200 ml.', price: 69.90, stock: 1, image: '/images/hidratante.jpg' },
-  { name: 'Aqua Vibe Lavanda', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Lavanda. 250 ml.', price: 49.99, stock: 1, image: '/images/bodysplash.jpg' }
+  { name: 'Chá de Camomila e Lavanda', category: 'sabonetes', description: 'Sabonete em barra puro vegetal que perfuma e cuida da sua pele. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 4, image: '/images/camomila-lavanda.jpg' },
+  { name: 'Alecrim e Sálvia', category: 'sabonetes', description: 'Sabonete em barra puro vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 3, image: '/images/alecrim-salvia.jpg' },
+  { name: 'Flor de Gengibre e Tangerina', category: 'sabonetes', description: 'Sabonete em barra energizante cremoso. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/gengibre-tangerina.jpg' },
+  { name: 'Manga e Água de Coco', category: 'sabonetes', description: 'Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/manga-agua-de-coco.jpg' },
+  { name: 'Acerola e Hibisco', category: 'sabonetes', description: 'Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.', price: 34.90, stock: 2, image: '/images/acerola-hibisco.jpg' },
+  { name: 'Algodão', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 2, image: '/images/algodao.jpg' },
+  { name: 'Néctar de Mel', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 1, image: '/images/nectar-de-mel.jpg' },
+  { name: 'Caramelo Salgado', category: 'sabonetes', description: 'Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.', price: 34.90, stock: 1, image: '/images/caramelo-salgado.jpg' },
+  { name: 'Pistache em Creme', category: 'sabonetes', description: 'Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.', price: 34.90, stock: 1, image: '/images/pistache-em-creme.jpg' },
+  { name: 'Macadâmia', category: 'sabonetes', description: 'Sabonete em barra da linha Natura Tododia.', price: 34.90, stock: 1, image: '/images/macadamia.jpg' },
+  { name: 'Body Splash Algodão', category: 'bodysplash', description: 'Body splash suave e confortável com notas florais. Frasco de 200 ml.', price: 96.90, stock: 3, image: '/images/body-splash-algodao.jpg' },
+  { name: 'Body Splash Macadâmia', category: 'bodysplash', description: 'Body splash marcante e envolvente com toque cítrico. 200 ml.', price: 96.90, stock: 2, image: '/images/body-splash-macadamia.jpg' },
+  { name: 'Body Splash Morango e Baunilha Dourada', category: 'bodysplash', description: 'Body splash irresistível com notas adocicadas. 200 ml.', price: 96.90, stock: 1, image: '/images/body-splash-morango-baunilha.jpg' },
+  { name: 'Sabonete Líquido Manga Rosa e Água de Coco', category: 'liquido', description: 'Sabonete líquido em gel para o corpo. 300 ml.', price: 50.90, stock: 2, image: '/images/sab-liq-manga-rosa.jpg' },
+  { name: 'Sabonete Líquido Cereja e Avelã', category: 'liquido', description: 'Sabonete líquido em gel para o corpo. 300 ml.', price: 50.90, stock: 1, image: '/images/sab-liq-cereja-avela.jpg' },
+  { name: 'Desodorante Roll-on Pele Uniforme', category: 'desodorantes', description: 'Desodorante antitranspirante roll-on 72h. 70 ml.', price: 29.90, stock: 3, image: '/images/desod-pele-uniforme.jpg' },
+  { name: 'Desodorante Roll-on Erva Doce', category: 'desodorantes', description: 'Desodorante antitranspirante roll-on 72h. 70 ml.', price: 29.90, stock: 10, image: '/images/desod-erva-doce.jpg' },
+  { name: 'Hidratante Macadâmia', category: 'hidratantes', description: 'Creme para o corpo com nutrição prebiótica. 400 ml.', price: 78.90, stock: 3, image: '/images/hidr-macadamia.jpg' },
+  { name: 'Hidratante Morango e Baunilha Dourada', category: 'hidratantes', description: 'Creme para o corpo com nutrição prebiótica. 400 ml.', price: 78.90, stock: 2, image: '/images/hidr-morango-baunilha.jpg' },
+  { name: 'Águas Lavanda', category: 'aguas', description: 'Desodorante colônia Natura Águas Lavanda. 170 ml.', price: 119.90, stock: 2, image: '/images/aguas-lavanda.jpg' },
+  { name: 'Águas Lírio', category: 'aguas', description: 'Desodorante colônia Natura Águas Lírio. 170 ml.', price: 119.90, stock: 2, image: '/images/aguas-lirio.jpg' },
+  { name: 'Ekos Frescor Maracujá', category: 'perfumaria', description: 'Frescor com aromático de maracujá. 150 ml.', price: 129.90, stock: 2, image: '/images/ekos-maracuja.jpg' },
+  { name: 'Kaiak Tradicional Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Tradicional. 100 ml.', price: 189.90, stock: 3, image: '/images/kaiak-tradicional.jpg' },
+  { name: 'Colônia Natura Homem', category: 'perfumaria', description: 'Desodorante colônia masculino Natura Homem. 100 ml.', price: 214.90, stock: 1, image: '/images/natura-homem.jpg' },
+  { name: 'Hidratante Ekos Castanha 200 ml', category: 'hidratantes', description: 'Creme para o corpo. Potência antirressecamento. 200 ml.', price: 69.90, stock: 1, image: '/images/ekos-hidr-castanha.jpg' },
+  { name: 'Aqua Vibe Lavanda', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Lavanda. 250 ml.', price: 49.99, stock: 1, image: '/images/aquavibe-lavanda.jpg' }
+];
+
+const legacyImagePaths = [
+  '/images/sabonete.jpg',
+  '/images/bodysplash.jpg',
+  '/images/liquido.jpg',
+  '/images/rollon.jpg',
+  '/images/hidratante.jpg',
+  '/images/aguas.jpg',
+  '/images/perfume.jpg'
 ];
 
 function normalizeProduct(row) {
@@ -98,6 +108,17 @@ const db = {
       }
       console.log(`Neon Postgres inicializado com ${initialProducts.length} produtos.`);
     } else {
+      let updatedImages = 0;
+      for (const p of initialProducts) {
+        const res = await pool.query(
+          'UPDATE products SET image = $1 WHERE name = $2 AND (image IS NULL OR image = ANY($3::text[]))',
+          [p.image, p.name, legacyImagePaths]
+        );
+        updatedImages += res.rowCount || 0;
+      }
+      if (updatedImages > 0) {
+        console.log(`Neon Postgres: ${updatedImages} fotos de produtos atualizadas.`);
+      }
       console.log(`Neon Postgres conectado (${countResult.rows[0].count} produtos).`);
     }
   },
