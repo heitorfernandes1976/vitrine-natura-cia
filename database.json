@@ -1,0 +1,481 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Chá de Camomila e Lavanda",
+      "category": "sabonetes",
+      "description": "Sabonete em barra puro vegetal que perfuma e cuida da sua pele. Caixa com 5 unidades de 90 g.",
+      "price": 34.9,
+      "stock": 4,
+      "image": "/images/camomila-lavanda.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Alecrim e Sálvia",
+      "category": "sabonetes",
+      "description": "Sabonete em barra puro vegetal, livre de gordura animal. Caixa com 5 unidades de 90 g.",
+      "price": 34.9,
+      "stock": 3,
+      "image": "/images/alecrim-salvia.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Flor de Gengibre e Tangerina",
+      "category": "sabonetes",
+      "description": "Sabonete em barra energizante cremoso. Caixa com 5 unidades de 90 g.",
+      "price": 34.9,
+      "stock": 2,
+      "image": "/images/gengibre-tangerina.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Manga e Água de Coco",
+      "category": "sabonetes",
+      "description": "Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.",
+      "price": 34.9,
+      "stock": 2,
+      "image": "/images/manga-agua-de-coco.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Acerola e Hibisco",
+      "category": "sabonetes",
+      "description": "Sabonete em barra puro vegetal. Caixa com 5 unidades de 90 g.",
+      "price": 34.9,
+      "stock": 2,
+      "image": "/images/acerola-hibisco.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Algodão",
+      "category": "sabonetes",
+      "description": "Sabonete em barra da linha Natura Tododia.",
+      "price": 34.9,
+      "stock": 2,
+      "image": "/images/algodao.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Néctar de Mel",
+      "category": "sabonetes",
+      "description": "Sabonete em barra da linha Natura Tododia.",
+      "price": 34.9,
+      "stock": 1,
+      "image": "/images/nectar-de-mel.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Caramelo Salgado",
+      "category": "sabonetes",
+      "description": "Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.",
+      "price": 34.9,
+      "stock": 1,
+      "image": "/images/caramelo-salgado.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Pistache em Creme",
+      "category": "sabonetes",
+      "description": "Edição especial. Sabonete em barra puro vegetal. Caixa com 5 un.",
+      "price": 34.9,
+      "stock": 1,
+      "image": "/images/pistache-em-creme.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Macadâmia",
+      "category": "sabonetes",
+      "description": "Sabonete em barra da linha Natura Tododia.",
+      "price": 34.9,
+      "stock": 1,
+      "image": "/images/macadamia.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Body Splash Algodão",
+      "category": "bodysplash",
+      "description": "Body splash suave e confortável com notas florais. Frasco de 200 ml.",
+      "price": 96.9,
+      "stock": 3,
+      "image": "/images/body-splash-algodao.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Body Splash Macadâmia",
+      "category": "bodysplash",
+      "description": "Body splash marcante e envolvente com toque cítrico. 200 ml.",
+      "price": 96.9,
+      "stock": 2,
+      "image": "/images/body-splash-macadamia.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Body Splash Morango e Baunilha Dourada",
+      "category": "bodysplash",
+      "description": "Body splash irresistível com notas adocicadas. 200 ml.",
+      "price": 96.9,
+      "stock": 1,
+      "image": "/images/body-splash-morango-baunilha.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Sabonete Líquido Manga Rosa e Água de Coco",
+      "category": "liquido",
+      "description": "Sabonete líquido em gel para o corpo. 300 ml.",
+      "price": 50.9,
+      "stock": 2,
+      "image": "/images/sab-liq-manga-rosa.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Sabonete Líquido Cereja e Avelã",
+      "category": "liquido",
+      "description": "Sabonete líquido em gel para o corpo. 300 ml.",
+      "price": 50.9,
+      "stock": 1,
+      "image": "/images/sab-liq-cereja-avela.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Desodorante Roll-on Pele Uniforme",
+      "category": "desodorantes",
+      "description": "Desodorante antitranspirante roll-on 72h. 70 ml.",
+      "price": 29.9,
+      "stock": 3,
+      "image": "/images/desod-pele-uniforme.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Desodorante Roll-on Erva Doce",
+      "category": "desodorantes",
+      "description": "Desodorante antitranspirante roll-on 72h. 70 ml.",
+      "price": 29.9,
+      "stock": 10,
+      "image": "/images/desod-erva-doce.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Hidratante Macadâmia",
+      "category": "hidratantes",
+      "description": "Creme para o corpo com nutrição prebiótica. 400 ml.",
+      "price": 78.9,
+      "stock": 3,
+      "image": "/images/hidr-macadamia.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Hidratante Morango e Baunilha Dourada",
+      "category": "hidratantes",
+      "description": "Creme para o corpo com nutrição prebiótica. 400 ml.",
+      "price": 78.9,
+      "stock": 2,
+      "image": "/images/hidr-morango-baunilha.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Águas Lavanda",
+      "category": "aguas",
+      "description": "Desodorante colônia Natura Águas Lavanda. 170 ml.",
+      "price": 119.9,
+      "stock": 2,
+      "image": "/images/aguas-lavanda.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Águas Lírio",
+      "category": "aguas",
+      "description": "Desodorante colônia Natura Águas Lírio. 170 ml.",
+      "price": 119.9,
+      "stock": 2,
+      "image": "/images/aguas-lirio.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Ekos Frescor Maracujá",
+      "category": "perfumaria",
+      "description": "Frescor com aromático de maracujá. 150 ml.",
+      "price": 129.9,
+      "stock": 2,
+      "image": "/images/ekos-maracuja.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Kaiak Tradicional Masculino",
+      "category": "perfumaria",
+      "description": "Desodorante colônia masculino Kaiak Tradicional. 100 ml.",
+      "price": 189.9,
+      "stock": 3,
+      "image": "/images/kaiak-tradicional.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Colônia Natura Homem",
+      "category": "perfumaria",
+      "description": "Desodorante colônia masculino Natura Homem. 100 ml.",
+      "price": 214.9,
+      "stock": 1,
+      "image": "/images/natura-homem.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Hidratante Ekos Castanha 200 ml",
+      "category": "hidratantes",
+      "description": "Creme para o corpo. Potência antirressecamento. 200 ml.",
+      "price": 69.9,
+      "stock": 1,
+      "image": "/images/ekos-hidr-castanha.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Aqua Vibe Lavanda",
+      "category": "bodysplash",
+      "description": "Body splash / colônia Avon Aqua Vibe Lavanda. 250 ml.",
+      "price": 49.99,
+      "stock": 1,
+      "image": "/images/aquavibe-lavanda.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Body Splash Néctar de Mel",
+      "category": "bodysplash",
+      "description": "Edição especial. Body splash quente e delicada com notas adocicadas florais. 200 ml.",
+      "price": 96.9,
+      "stock": 1,
+      "image": "/images/body-splash-nectar-de-mel.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Sabonete Líquido Chá de Camomila e Lavanda",
+      "category": "liquido",
+      "description": "Sabonete líquido cremoso banho nas nuvens com fragrância relaxante. 290 g / 300 ml.",
+      "price": 50.9,
+      "stock": 1,
+      "image": "/images/sab-liq-camomila-lavanda.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Sabonete Líquido Macadâmia",
+      "category": "liquido",
+      "description": "Sabonete líquido cremoso para o corpo. Mantém a pele hidratada e perfumada. 300 ml.",
+      "price": 50.9,
+      "stock": 1,
+      "image": "/images/sab-liq-macadamia.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Sabonete Líquido Romã e Flor de Amora",
+      "category": "liquido",
+      "description": "Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada. 290 g / 300 ml.",
+      "price": 50.9,
+      "stock": 1,
+      "image": "/images/sab-liq-roma-amora.jpg"
+    },
+    {
+      "id": 31,
+      "name": "Hidratante Amora e Flor de Pêssego",
+      "category": "hidratantes",
+      "description": "Creme sorbet para o corpo com nutrição prebiótica. Frasco de 400 ml.",
+      "price": 78.9,
+      "stock": 1,
+      "image": "/images/hidr-amora-pessego.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Hidratante Ameixa e Flor de Baunilha",
+      "category": "hidratantes",
+      "description": "Creme para o corpo com nutrição prebiótica. Frasco de 400 ml.",
+      "price": 78.9,
+      "stock": 1,
+      "image": "/images/hidr-ameixa-baunilha.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Hidratante Chá de Camomila e Lavanda",
+      "category": "hidratantes",
+      "description": "Creme noturno para o corpo com nutrição prebiótica + B5. Frasco de 400 ml.",
+      "price": 78.9,
+      "stock": 1,
+      "image": "/images/hidr-camomila-lavanda.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Águas Violeta (antigo Limiar)",
+      "category": "aguas",
+      "description": "Desodorante colônia Natura Águas Violeta (antigo Limiar). Frasco de 170 ml.",
+      "price": 119.9,
+      "stock": 2,
+      "image": "/images/aguas-violeta.jpg"
+    },
+    {
+      "id": 35,
+      "name": "Ekos Frescor Madeira em Flor",
+      "category": "perfumaria",
+      "description": "Frescor com óleo essencial de copaíba. Frasco de 150 ml.",
+      "price": 129.9,
+      "stock": 1,
+      "image": "/images/ekos-madeira-em-flor.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Ekos Frescor Hortelã Pimenta (Banho de Cheiro)",
+      "category": "perfumaria",
+      "description": "Banho de cheiro. Frescor com óleo essencial de hortelã pimenta. Frasco de 150 ml.",
+      "price": 129.9,
+      "stock": 1,
+      "image": "/images/ekos-hortela-pimenta.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Kaiak Aventura Masculino",
+      "category": "perfumaria",
+      "description": "Desodorante colônia masculino Kaiak Aventura. Frasco de 100 ml.",
+      "price": 189.9,
+      "stock": 2,
+      "image": "/images/kaiak-aventura.jpg"
+    },
+    {
+      "id": 38,
+      "name": "Kaiak Urbe Masculino",
+      "category": "perfumaria",
+      "description": "Desodorante colônia masculino Kaiak Urbe. Frasco de 100 ml.",
+      "price": 189.9,
+      "stock": 2,
+      "image": "/images/kaiak-urbe.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Kaiak Pulso Masculino",
+      "category": "perfumaria",
+      "description": "Desodorante colônia masculino Kaiak Pulso. Frasco de 100 ml.",
+      "price": 189.9,
+      "stock": 1,
+      "image": "/images/kaiak-pulso.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Biografia Assinatura Feminino",
+      "category": "perfumaria",
+      "description": "Desodorante colônia feminino Natura Biografia Assinatura. Frasco de 100 ml.",
+      "price": 209.9,
+      "stock": 1,
+      "image": "/images/biografia-assinatura.jpg"
+    },
+    {
+      "id": 41,
+      "name": "Luna",
+      "category": "perfumaria",
+      "description": "Desodorante colônia feminino Natura Luna. Frasco de 75 ml.",
+      "price": 189.9,
+      "stock": 2,
+      "image": "/images/luna.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Ilía Secreto",
+      "category": "perfumaria",
+      "description": "Deo parfum feminino Natura Ilía Secreto. Frasco de 50 ml.",
+      "price": 199.9,
+      "stock": 1,
+      "image": "/images/ilia-secreto.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Polpa Ekos Andiroba 200 ml",
+      "category": "hidratantes",
+      "description": "Polpa para o corpo. Potência anticansaço, restaura a pele. Frasco de 200 ml.",
+      "price": 69.9,
+      "stock": 1,
+      "image": "/images/ekos-hidr-andiroba.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Hidratante Ekos Maracujá 200 ml",
+      "category": "hidratantes",
+      "description": "Creme para o corpo. Potência antiestresse, acalma a pele. Frasco de 200 ml.",
+      "price": 69.9,
+      "stock": 1,
+      "image": "/images/ekos-hidr-maracuja.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Hidratante Ekos Cupuaçu 400 ml",
+      "category": "hidratantes",
+      "description": "Creme firmador para o corpo. Potência antiflacidez, revigora a pele. Frasco de 400 ml.",
+      "price": 89.9,
+      "stock": 2,
+      "image": "/images/ekos-hidr-cupuacu.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Creme para Mãos Algodão 50 ml",
+      "category": "hidratantes",
+      "description": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml.",
+      "price": 39.9,
+      "stock": 2,
+      "image": "/images/maos-algodao.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Creme para Mãos Cereja e Avelã 50 ml",
+      "category": "hidratantes",
+      "description": "Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml.",
+      "price": 39.9,
+      "stock": 1,
+      "image": "/images/maos-cereja-avela.jpg"
+    },
+    {
+      "id": 48,
+      "name": "Desodorante Spray Kaiak Oceano",
+      "category": "desodorantes",
+      "description": "Deo corporal masculino em spray. Fragrância Kaiak Oceano. 100 ml.",
+      "price": 56.9,
+      "stock": 1,
+      "image": "/images/desod-spray-kaiak-oceano.jpg"
+    },
+    {
+      "id": 49,
+      "name": "Desodorante Spray Natura Homem",
+      "category": "desodorantes",
+      "description": "Deo corporal masculino em spray. Fragrância Natura Homem. 100 ml.",
+      "price": 56.9,
+      "stock": 1,
+      "image": "/images/desod-spray-natura-homem.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Sabonete Ekos Cupuaçu",
+      "category": "sabonetes",
+      "description": "Caixa de sabonete em barra Natura Ekos Cupuaçu.",
+      "price": 45.9,
+      "stock": 1,
+      "image": "/images/sab-ekos-cupuacu.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Sabonete Facial Esfoliante Natura Homem",
+      "category": "perfumaria",
+      "description": "Limpa e esfolia estimulando a renovação da pele. 75 ml.",
+      "price": 63.9,
+      "stock": 1,
+      "image": "/images/sab-facial-natura-homem.jpg"
+    },
+    {
+      "id": 52,
+      "name": "Aqua Vibe Jabuticaba",
+      "category": "bodysplash",
+      "description": "Body splash / colônia Avon Aqua Vibe Jabuticaba. Frasco de 250 ml.",
+      "price": 49.99,
+      "stock": 1,
+      "image": "/images/aquavibe-jabuticaba.jpg"
+    },
+    {
+      "id": 53,
+      "name": "Aqua Vibe Alfazema",
+      "category": "bodysplash",
+      "description": "Body splash / colônia Avon Aqua Vibe Alfazema. Frasco de 250 ml.",
+      "price": 49.99,
+      "stock": 1,
+      "image": "/images/aquavibe-alfazema.jpg"
+    }
+  ]
+}

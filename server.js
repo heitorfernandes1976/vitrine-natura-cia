@@ -4,7 +4,7 @@ const path = require('path');
 const db = require('./database');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 
 function safeEqual(a, b) {
   const bufA = Buffer.from(a);
