@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natura Tododia · Loja Oficial</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <span class="bg-orange-600 text-white font-bold px-3 py-1 rounded-full text-lg">Natura</span>
+        <span class="text-xl font-semibold tracking-tight text-slate-900">Tododia · Loja</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="/admin" class="text-sm font-medium text-slate-600 hover:text-orange-600"><i class="fas fa-lock mr-1"></i> Painel Admin</a>
+        <button onclick="toggleCart()" class="relative bg-orange-600 text-white px-4 py-2 rounded-full font-medium hover:bg-orange-700 transition flex items-center">
+          <i class="fas fa-shopping-bag mr-2"></i> Sacola <span id="cart-count" class="ml-2 bg-white text-orange-600 font-bold px-2 py-0.5 rounded-full text-xs">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-orange-500 to-amber-600 text-white py-12 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">Produtos Natura para o seu dia a dia</h1>
+      <p class="text-lg opacity-90 mb-6">Monte sua sacola de produtos Natura Tododia e envie o pedido diretamente pelo WhatsApp com praticidade.</p>
+      <div class="flex flex-wrap justify-center gap-2 text-sm">
+        <a href="/?category=all" class="px-4 py-2 rounded-full <%= currentCategory === 'all' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Todos</a>
+        <a href="/?category=sabonetes" class="px-4 py-2 rounded-full <%= currentCategory === 'sabonetes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Sabonetes</a>
+        <a href="/?category=bodysplash" class="px-4 py-2 rounded-full <%= currentCategory === 'bodysplash' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Body Splash</a>
+        <a href="/?category=liquido" class="px-4 py-2 rounded-full <%= currentCategory === 'liquido' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Sabonete Líquido</a>
+        <a href="/?category=desodorantes" class="px-4 py-2 rounded-full <%= currentCategory === 'desodorantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Desodorantes</a>
+        <a href="/?category=hidratantes" class="px-4 py-2 rounded-full <%= currentCategory === 'hidratantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Hidratantes</a>
+        <a href="/?category=aguas" class="px-4 py-2 rounded-full <%= currentCategory === 'aguas' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Águas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Grid -->
+  <main class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <% products.forEach(product => { %>
+        <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="h-48 bg-slate-100 flex items-center justify-center text-slate-400">
+              <i class="fas fa-pump-soap text-5xl"></i>
+            </div>
+            <div class="p-5">
+              <span class="text-xs font-bold text-orange-600 uppercase tracking-wider"><%= product.category %></span>
+              <h2 class="text-lg font-semibold text-slate-900 mt-1 mb-2"><%= product.name %></h2>
+              <p class="text-slate-600 text-sm mb-4 line-clamp-2"><%= product.description %></p>
+            </div>
+          </div>
+          <div class="p-5 pt-0 flex items-center justify-between">
+            <div>
+              <span class="text-xl font-bold text-slate-900">R$ <%= product.price.toFixed(2).replace('.', ',') %></span>
+              <p class="text-xs text-slate-500">Restam <%= product.stock %> un.</p>
+            </div>
+            <button onclick="addToCart('<%= product.id %>', '<%= product.name %>', <%= product.price %>, <%= product.stock %>)" 
+                    class="bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-orange-700 transition">
+              <i class="fas fa-plus mr-1"></i> Adicionar
+            </button>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="fixed inset-0 bg-black/50 z-50 hidden flex justify-end">
+    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex justify-between items-center border-b pb-4 mb-4">
+          <h2 class="text-xl font-bold text-slate-900"><i class="fas fa-shopping-bag mr-2 text-orange-600"></i> Sua Sacola</h2>
+          <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-600 text-xl"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="cart-items" class="space-y-4 overflow-y-auto max-h-[60vh]">
+          <!-- Itens injetados via JS -->
+        </div>
+      </div>
+      <div class="border-t pt-4">
+        <div class="flex justify-between text-lg font-bold mb-4">
+          <span>Total:</span>
+          <span id="cart-total" class="text-orange-600">R$ 0,00</span>
+        </div>
+        <button onclick="checkoutWhatsApp()" class="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center shadow-lg shadow-emerald-600/20">
+          <i class="fab fa-whatsapp text-xl mr-2"></i> Enviar Pedido via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t py-6 text-center text-sm text-slate-500 mt-12">
+    <p>Natura Tododia · Catálogo Oficial & Pedidos Online</p>
+  </footer>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem('natura_cart')) || [];
+
+    function saveCart() {
+      localStorage.setItem('natura_cart', JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function addToCart(id, name, price, stock) {
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        if (existing.qty < stock) {
+          existing.qty++;
+        } else {
+          alert('Quantidade máxima disponível em estoque atingida.');
+        }
+      } else {
+        cart.push({ id, name, price, qty: 1, stock });
+      }
+      saveCart();
+      toggleCart();
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(item => item.id !== id);
+      saveCart();
+    }
+
+    function updateCartUI() {
+      const countEl = document.getElementById('cart-count');
+      const itemsEl = document.getElementById('cart-items');
+      const totalEl = document.getElementById('cart-total');
+
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      countEl.innerText = totalCount;
+
+      if (cart.length === 0) {
+        itemsEl.innerHTML = '<p class="text-slate-500 text-center py-8">Sua sacola está vazia.</p>';
+        totalEl.innerText = 'R$ 0,00';
+        return;
+      }
+
+      let html = '';
+      let total = 0;
+      cart.forEach(item => {
+        total += item.price * item.qty;
+        html += `
+          <div class="flex justify-between items-center border-b pb-3">
+            <div>
+              <h4 class="font-semibold text-slate-900">${item.name}</h4>
+              <p class="text-sm text-slate-500">R$ ${item.price.toFixed(2).replace('.', ',')} x ${item.qty}</p>
+            </div>
+            <div class="flex items-center space-x-2">
+              <span class="font-bold text-slate-900">R$ ${(item.price * item.qty).toFixed(2).replace('.', ',')}</span>
+              <button onclick="removeFromCart('${item.id}')" class="text-red-500 hover:text-red-700 ml-2"><i class="fas fa-trash"></i></button>
+            </div>
+          </div>
+        `;
+      });
+      itemsEl.innerHTML = html;
+      totalEl.innerText = `R$ ${total.toFixed(2).replace('.', ',')}`;
+    }
+
+    function toggleCart() {
+      const modal = document.getElementById('cart-modal');
+      modal.classList.toggle('hidden');
+    }
+
+    function checkoutWhatsApp() {
+      if (cart.length === 0) {
+        alert('Sua sacola está vazia!');
+        return;
+      }
+      let message = 'Olá! Gostaria de fazer o seguinte pedido na Loja Natura:\n\n';
+      let total = 0;
+      cart.forEach(item => {
+        message += `▪️ ${item.qty}x ${item.name} - R$ ${(item.price * item.qty).toFixed(2).replace('.', ',')}\n`;
+        total += item.price * item.qty;
+      });
+      message += `\n*Total do Pedido: R$ ${total.toFixed(2).replace('.', ',')}*\n\nAguardo confirmação de disponibilidade!`;
+      
+      const phone = '5511999999999'; // Substituir pelo número real se necessário
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank');
+    }
+
+    updateCartUI();
+  </script>
+</body>
+</html>
