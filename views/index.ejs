@@ -38,6 +38,7 @@
         <a href="/?category=desodorantes" class="px-4 py-2 rounded-full <%= currentCategory === 'desodorantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Desodorantes</a>
         <a href="/?category=hidratantes" class="px-4 py-2 rounded-full <%= currentCategory === 'hidratantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Hidratantes</a>
         <a href="/?category=aguas" class="px-4 py-2 rounded-full <%= currentCategory === 'aguas' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Águas</a>
+        <a href="/?category=perfumaria" class="px-4 py-2 rounded-full <%= currentCategory === 'perfumaria' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Perfumaria</a>
       </div>
     </div>
   </section>
@@ -94,9 +95,15 @@
           <span>Total:</span>
           <span id="cart-total" class="text-orange-600">R$ 0,00</span>
         </div>
-        <button onclick="checkoutWhatsApp()" class="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center shadow-lg shadow-emerald-600/20">
-          <i class="fab fa-whatsapp text-xl mr-2"></i> Enviar Pedido via WhatsApp
-        </button>
+        <div class="space-y-2">
+          <p class="text-xs text-slate-500 text-center">Escolha para quem enviar seu pedido:</p>
+          <button onclick="checkoutWhatsApp('558588158843', 'Anna Beatriz')" class="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center shadow-lg shadow-emerald-600/20">
+            <i class="fab fa-whatsapp text-xl mr-2"></i> WhatsApp · Anna Beatriz
+          </button>
+          <button onclick="checkoutWhatsApp('558588230332', 'Alessandra Fernandes')" class="w-full bg-emerald-700 text-white py-3 rounded-xl font-bold hover:bg-emerald-800 transition flex items-center justify-center shadow-lg shadow-emerald-700/20">
+            <i class="fab fa-whatsapp text-xl mr-2"></i> WhatsApp · Alessandra Fernandes
+          </button>
+        </div>
       </div>
     </div>
   </div>
@@ -174,20 +181,19 @@
       modal.classList.toggle('hidden');
     }
 
-    function checkoutWhatsApp() {
+    function checkoutWhatsApp(phone, atendente) {
       if (cart.length === 0) {
         alert('Sua sacola está vazia!');
         return;
       }
-      let message = 'Olá! Gostaria de fazer o seguinte pedido na Vitrine Natura & Cia:\n\n';
+      let message = `Olá, ${atendente}! Gostaria de fazer o seguinte pedido na Vitrine Natura & Cia:\n\n`;
       let total = 0;
       cart.forEach(item => {
         message += `▪️ ${item.qty}x ${item.name} - R$ ${(item.price * item.qty).toFixed(2).replace('.', ',')}\n`;
         total += item.price * item.qty;
       });
       message += `\n*Total do Pedido: R$ ${total.toFixed(2).replace('.', ',')}*\n\nAguardo confirmação de disponibilidade!`;
-      
-      const phone = '5511999999999'; // Substituir pelo número real se necessário
+
       const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
       window.open(url, '_blank');
     }

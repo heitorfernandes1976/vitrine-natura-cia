@@ -30,7 +30,34 @@ const initialProducts = [
   { name: 'Kaiak Tradicional Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Tradicional. 100 ml.', price: 189.90, stock: 3, image: '/images/kaiak-tradicional.jpg' },
   { name: 'Colônia Natura Homem', category: 'perfumaria', description: 'Desodorante colônia masculino Natura Homem. 100 ml.', price: 214.90, stock: 1, image: '/images/natura-homem.jpg' },
   { name: 'Hidratante Ekos Castanha 200 ml', category: 'hidratantes', description: 'Creme para o corpo. Potência antirressecamento. 200 ml.', price: 69.90, stock: 1, image: '/images/ekos-hidr-castanha.jpg' },
-  { name: 'Aqua Vibe Lavanda', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Lavanda. 250 ml.', price: 49.99, stock: 1, image: '/images/aquavibe-lavanda.jpg' }
+  { name: 'Aqua Vibe Lavanda', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Lavanda. 250 ml.', price: 49.99, stock: 1, image: '/images/aquavibe-lavanda.jpg' },
+  { name: 'Body Splash Néctar de Mel', category: 'bodysplash', description: 'Edição especial. Body splash quente e delicada com notas adocicadas florais. 200 ml.', price: 96.90, stock: 1, image: '/images/body-splash-nectar-de-mel.jpg' },
+  { name: 'Sabonete Líquido Chá de Camomila e Lavanda', category: 'liquido', description: 'Sabonete líquido cremoso banho nas nuvens com fragrância relaxante. 290 g / 300 ml.', price: 50.90, stock: 1, image: '/images/sab-liq-camomila-lavanda.jpg' },
+  { name: 'Sabonete Líquido Macadâmia', category: 'liquido', description: 'Sabonete líquido cremoso para o corpo. Mantém a pele hidratada e perfumada. 300 ml.', price: 50.90, stock: 1, image: '/images/sab-liq-macadamia.jpg' },
+  { name: 'Sabonete Líquido Romã e Flor de Amora', category: 'liquido', description: 'Sabonete líquido em gel para o corpo. Mantém a pele hidratada e perfumada. 290 g / 300 ml.', price: 50.90, stock: 1, image: '/images/sab-liq-roma-amora.jpg' },
+  { name: 'Hidratante Amora e Flor de Pêssego', category: 'hidratantes', description: 'Creme sorbet para o corpo com nutrição prebiótica. Frasco de 400 ml.', price: 78.90, stock: 1, image: '/images/hidr-amora-pessego.jpg' },
+  { name: 'Hidratante Ameixa e Flor de Baunilha', category: 'hidratantes', description: 'Creme para o corpo com nutrição prebiótica. Frasco de 400 ml.', price: 78.90, stock: 1, image: '/images/hidr-ameixa-baunilha.jpg' },
+  { name: 'Hidratante Chá de Camomila e Lavanda', category: 'hidratantes', description: 'Creme noturno para o corpo com nutrição prebiótica + B5. Frasco de 400 ml.', price: 78.90, stock: 1, image: '/images/hidr-camomila-lavanda.jpg' },
+  { name: 'Águas Violeta (antigo Limiar)', category: 'aguas', description: 'Desodorante colônia Natura Águas Violeta (antigo Limiar). Frasco de 170 ml.', price: 119.90, stock: 2, image: '/images/aguas-violeta.jpg' },
+  { name: 'Ekos Frescor Madeira em Flor', category: 'perfumaria', description: 'Frescor com óleo essencial de copaíba. Frasco de 150 ml.', price: 129.90, stock: 1, image: '/images/ekos-madeira-em-flor.jpg' },
+  { name: 'Ekos Frescor Hortelã Pimenta (Banho de Cheiro)', category: 'perfumaria', description: 'Banho de cheiro. Frescor com óleo essencial de hortelã pimenta. Frasco de 150 ml.', price: 129.90, stock: 1, image: '/images/ekos-hortela-pimenta.jpg' },
+  { name: 'Kaiak Aventura Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Aventura. Frasco de 100 ml.', price: 189.90, stock: 2, image: '/images/kaiak-aventura.jpg' },
+  { name: 'Kaiak Urbe Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Urbe. Frasco de 100 ml.', price: 189.90, stock: 2, image: '/images/kaiak-urbe.jpg' },
+  { name: 'Kaiak Pulso Masculino', category: 'perfumaria', description: 'Desodorante colônia masculino Kaiak Pulso. Frasco de 100 ml.', price: 189.90, stock: 1, image: '/images/kaiak-pulso.jpg' },
+  { name: 'Biografia Assinatura Feminino', category: 'perfumaria', description: 'Desodorante colônia feminino Natura Biografia Assinatura. Frasco de 100 ml.', price: 209.90, stock: 1, image: '/images/biografia-assinatura.jpg' },
+  { name: 'Luna', category: 'perfumaria', description: 'Desodorante colônia feminino Natura Luna. Frasco de 75 ml.', price: 189.90, stock: 2, image: '/images/luna.jpg' },
+  { name: 'Ilía Secreto', category: 'perfumaria', description: 'Deo parfum feminino Natura Ilía Secreto. Frasco de 50 ml.', price: 199.90, stock: 1, image: '/images/ilia-secreto.jpg' },
+  { name: 'Polpa Ekos Andiroba 200 ml', category: 'hidratantes', description: 'Polpa para o corpo. Potência anticansaço, restaura a pele. Frasco de 200 ml.', price: 69.90, stock: 1, image: '/images/ekos-hidr-andiroba.jpg' },
+  { name: 'Hidratante Ekos Maracujá 200 ml', category: 'hidratantes', description: 'Creme para o corpo. Potência antiestresse, acalma a pele. Frasco de 200 ml.', price: 69.90, stock: 1, image: '/images/ekos-hidr-maracuja.jpg' },
+  { name: 'Hidratante Ekos Cupuaçu 400 ml', category: 'hidratantes', description: 'Creme firmador para o corpo. Potência antiflacidez, revigora a pele. Frasco de 400 ml.', price: 89.90, stock: 2, image: '/images/ekos-hidr-cupuacu.jpg' },
+  { name: 'Creme para Mãos Algodão 50 ml', category: 'hidratantes', description: 'Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml.', price: 39.90, stock: 2, image: '/images/maos-algodao.jpg' },
+  { name: 'Creme para Mãos Cereja e Avelã 50 ml', category: 'hidratantes', description: 'Creme para mãos. Nutre com prebiótico, manteiga de cacau e óleo de linhaça. 50 ml.', price: 39.90, stock: 1, image: '/images/maos-cereja-avela.jpg' },
+  { name: 'Desodorante Spray Kaiak Oceano', category: 'desodorantes', description: 'Deo corporal masculino em spray. Fragrância Kaiak Oceano. 100 ml.', price: 56.90, stock: 1, image: '/images/desod-spray-kaiak-oceano.jpg' },
+  { name: 'Desodorante Spray Natura Homem', category: 'desodorantes', description: 'Deo corporal masculino em spray. Fragrância Natura Homem. 100 ml.', price: 56.90, stock: 1, image: '/images/desod-spray-natura-homem.jpg' },
+  { name: 'Sabonete Ekos Cupuaçu', category: 'sabonetes', description: 'Caixa de sabonete em barra Natura Ekos Cupuaçu.', price: 45.90, stock: 1, image: '/images/sab-ekos-cupuacu.jpg' },
+  { name: 'Sabonete Facial Esfoliante Natura Homem', category: 'perfumaria', description: 'Limpa e esfolia estimulando a renovação da pele. 75 ml.', price: 63.90, stock: 1, image: '/images/sab-facial-natura-homem.jpg' },
+  { name: 'Aqua Vibe Jabuticaba', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Jabuticaba. Frasco de 250 ml.', price: 49.99, stock: 1, image: '/images/aquavibe-jabuticaba.jpg' },
+  { name: 'Aqua Vibe Alfazema', category: 'bodysplash', description: 'Body splash / colônia Avon Aqua Vibe Alfazema. Frasco de 250 ml.', price: 49.99, stock: 1, image: '/images/aquavibe-alfazema.jpg' }
 ];
 
 const legacyImagePaths = [
@@ -109,17 +136,30 @@ const db = {
       console.log(`Neon Postgres inicializado com ${initialProducts.length} produtos.`);
     } else {
       let updatedImages = 0;
+      let insertedProducts = 0;
       for (const p of initialProducts) {
         const res = await pool.query(
           'UPDATE products SET image = $1 WHERE name = $2 AND (image IS NULL OR image = ANY($3::text[]))',
           [p.image, p.name, legacyImagePaths]
         );
         updatedImages += res.rowCount || 0;
+
+        const exists = await pool.query('SELECT 1 FROM products WHERE name = $1 LIMIT 1', [p.name]);
+        if (exists.rowCount === 0) {
+          await pool.query(
+            'INSERT INTO products (name, category, description, price, stock, image) VALUES ($1, $2, $3, $4, $5, $6)',
+            [p.name, p.category, p.description, p.price, p.stock, p.image]
+          );
+          insertedProducts++;
+        }
       }
       if (updatedImages > 0) {
         console.log(`Neon Postgres: ${updatedImages} fotos de produtos atualizadas.`);
       }
-      console.log(`Neon Postgres conectado (${countResult.rows[0].count} produtos).`);
+      if (insertedProducts > 0) {
+        console.log(`Neon Postgres: ${insertedProducts} novos produtos adicionados.`);
+      }
+      console.log(`Neon Postgres conectado (${countResult.rows[0].count + insertedProducts} produtos).`);
     }
   },
 
