@@ -46,7 +46,7 @@ app.set('views', path.join(__dirname, 'views'));
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
-app.use('/admin', requireAdminAuth);
+app.use('/adminNatura', requireAdminAuth);
 
 // Rota principal (Loja)
 app.get('/', async (req, res) => {
@@ -61,7 +61,7 @@ app.get('/', async (req, res) => {
 });
 
 // Painel Administrativo (Dashboard)
-app.get('/admin', async (req, res) => {
+app.get('/adminNatura', async (req, res) => {
   try {
     const products = await db.getAllProducts({ orderByDesc: true });
     res.render('admin', { products });
@@ -72,10 +72,10 @@ app.get('/admin', async (req, res) => {
 });
 
 // Adicionar Produto
-app.post('/admin/products', async (req, res) => {
+app.post('/adminNatura/products', async (req, res) => {
   try {
     await db.addProduct(req.body);
-    res.redirect('/admin');
+    res.redirect('/adminNatura');
   } catch (err) {
     console.error(err);
     res.status(500).send('Erro ao adicionar produto.');
@@ -83,10 +83,10 @@ app.post('/admin/products', async (req, res) => {
 });
 
 // Atualizar Estoque / Produto
-app.post('/admin/products/update/:id', async (req, res) => {
+app.post('/adminNatura/products/update/:id', async (req, res) => {
   try {
     await db.updateProduct(req.params.id, req.body);
-    res.redirect('/admin');
+    res.redirect('/adminNatura');
   } catch (err) {
     console.error(err);
     res.status(500).send('Erro ao atualizar produto.');
@@ -94,10 +94,10 @@ app.post('/admin/products/update/:id', async (req, res) => {
 });
 
 // Deletar Produto
-app.get('/admin/products/delete/:id', async (req, res) => {
+app.get('/adminNatura/products/delete/:id', async (req, res) => {
   try {
     await db.deleteProduct(req.params.id);
-    res.redirect('/admin');
+    res.redirect('/adminNatura');
   } catch (err) {
     console.error(err);
     res.status(500).send('Erro ao deletar produto.');

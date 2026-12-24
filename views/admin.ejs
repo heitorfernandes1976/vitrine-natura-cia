@@ -25,7 +25,7 @@
     <!-- Formulário Adicionar Produto -->
     <div class="bg-white rounded-xl shadow-sm p-6 border border-slate-200">
       <h2 class="text-lg font-bold text-slate-900 mb-4"><i class="fas fa-plus-circle text-orange-600 mr-2"></i> Adicionar Novo Produto</h2>
-      <form action="/admin/products" method="POST" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <form action="/adminNatura/products" method="POST" class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div>
           <label class="block text-xs font-semibold uppercase text-slate-600 mb-1">Nome do Produto</label>
           <input type="text" name="name" required class="w-full border rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-orange-500 focus:outline-none">
@@ -83,7 +83,7 @@
           <tbody class="divide-y divide-slate-100">
             <% products.forEach(product => { %>
               <tr class="hover:bg-slate-50">
-                <form action="/admin/products/update/<%= product.id %>" method="POST">
+                <form action="/adminNatura/products/update/<%= product.id %>" method="POST">
                   <td class="p-4 font-mono text-slate-500">#<%= product.id %></td>
                   <td class="p-4 font-semibold text-slate-900">
                     <div class="flex items-center space-x-3">
@@ -102,7 +102,7 @@
                     <button type="submit" class="bg-emerald-600 text-white px-3 py-1 rounded text-xs font-bold hover:bg-emerald-700 transition" title="Atualizar">
                       <i class="fas fa-save"></i>
                     </button>
-                    <a href="/admin/products/delete/<%= product.id %>" onclick="return confirm('Tem certeza que deseja excluir este produto?')" class="bg-red-600 text-white px-3 py-1 rounded text-xs font-bold hover:bg-red-700 transition inline-block" title="Excluir">
+                    <a href="/adminNatura/products/delete/<%= product.id %>" onclick="return confirm('Tem certeza que deseja excluir este produto?')" class="bg-red-600 text-white px-3 py-1 rounded text-xs font-bold hover:bg-red-700 transition inline-block" title="Excluir">
                       <i class="fas fa-trash"></i>
                     </a>
                   </td>
