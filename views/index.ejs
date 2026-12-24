@@ -3,42 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vitrine Natura &amp; Cia</title>
+  <title>Vitrine Natura &amp; Cia · Especial de Natal</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @keyframes snow-fall {
+      0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+      10% { opacity: 0.85; }
+      90% { opacity: 0.85; }
+      100% { transform: translateY(340px) translateX(18px); opacity: 0; }
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      color: rgba(255, 255, 255, 0.75);
+      pointer-events: none;
+      user-select: none;
+      animation: snow-fall linear infinite;
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans">
+<body class="bg-[#fcf9f4] text-slate-800 font-sans">
+
+  <!-- Faixa Natalina -->
+  <div class="bg-emerald-950 text-amber-200 text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide border-b border-amber-400/40">
+    <i class="fas fa-holly-berry mr-1 text-red-400"></i>
+    Especial de Natal &middot; Presenteie quem voc&ecirc; ama e finalize pelo WhatsApp
+    <i class="fas fa-star ml-1 text-amber-300"></i>
+  </div>
 
   <!-- Header -->
-  <header class="bg-white shadow-sm sticky top-0 z-50">
+  <header class="bg-white/95 backdrop-blur shadow-sm border-b border-amber-200/70 sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
       <div class="flex items-center space-x-2">
-        <span class="bg-orange-600 text-white font-bold px-3 py-1 rounded-full text-lg">Vitrine</span>
-        <span class="text-xl font-semibold tracking-tight text-slate-900">Natura &amp; Cia</span>
+        <span class="bg-gradient-to-r from-red-800 to-red-700 text-amber-200 font-bold px-3 py-1 rounded-full text-lg shadow-sm border border-amber-300/40">
+          <i class="fas fa-gift mr-1"></i>Vitrine
+        </span>
+        <span class="text-xl font-semibold tracking-tight text-emerald-950">Natura &amp; Cia</span>
       </div>
       <div class="flex items-center space-x-4">
-        <a href="/admin" class="text-sm font-medium text-slate-600 hover:text-orange-600"><i class="fas fa-lock mr-1"></i> Painel Admin</a>
-        <button onclick="toggleCart()" class="relative bg-orange-600 text-white px-4 py-2 rounded-full font-medium hover:bg-orange-700 transition flex items-center">
-          <i class="fas fa-shopping-bag mr-2"></i> Sacola <span id="cart-count" class="ml-2 bg-white text-orange-600 font-bold px-2 py-0.5 rounded-full text-xs">0</span>
+        <a href="/admin" class="text-sm font-medium text-emerald-900 hover:text-red-700 transition"><i class="fas fa-lock mr-1"></i> Painel Admin</a>
+        <button onclick="toggleCart()" class="relative bg-red-700 text-white px-4 py-2 rounded-full font-medium hover:bg-red-800 transition flex items-center shadow-sm border border-amber-300/40">
+          <i class="fas fa-shopping-bag mr-2 text-amber-200"></i> Sacola <span id="cart-count" class="ml-2 bg-amber-300 text-red-950 font-bold px-2 py-0.5 rounded-full text-xs">0</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="bg-gradient-to-r from-orange-500 to-amber-600 text-white py-12 px-4 text-center">
-    <div class="max-w-3xl mx-auto">
-      <h1 class="text-3xl md:text-5xl font-bold mb-4">Vitrine Natura &amp; Cia</h1>
-      <p class="text-lg opacity-90 mb-6">Monte sua sacola de produtos Natura Tododia e envie o pedido diretamente pelo WhatsApp com praticidade.</p>
+  <!-- Hero Section Natalino -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-red-900 via-red-800 to-emerald-950 text-white py-14 px-4 text-center border-b-4 border-amber-400">
+    <!-- Flocos decorativos leves -->
+    <span class="snowflake text-sm" style="left:6%; animation-duration:9s; animation-delay:0s;">❄</span>
+    <span class="snowflake text-xs" style="left:16%; animation-duration:12s; animation-delay:2s;">✦</span>
+    <span class="snowflake text-base" style="left:28%; animation-duration:10s; animation-delay:1s;">❄</span>
+    <span class="snowflake text-xs" style="left:42%; animation-duration:13s; animation-delay:3s;">❄</span>
+    <span class="snowflake text-sm" style="left:58%; animation-duration:11s; animation-delay:0.5s;">✦</span>
+    <span class="snowflake text-base" style="left:72%; animation-duration:9.5s; animation-delay:2.5s;">❄</span>
+    <span class="snowflake text-xs" style="left:84%; animation-duration:12.5s; animation-delay:1.5s;">❄</span>
+    <span class="snowflake text-sm" style="left:93%; animation-duration:10.5s; animation-delay:4s;">✦</span>
+
+    <div class="relative z-10 max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/50 text-amber-200 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
+        <i class="fas fa-tree text-emerald-300"></i> Edição Especial de Natal <i class="fas fa-star text-amber-300"></i>
+      </div>
+      <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Vitrine Natura &amp; Cia</h1>
+      <p class="text-lg text-amber-50/90 mb-7">Monte sua sacola de presentes de Natal com produtos Natura e envie seu pedido diretamente pelo WhatsApp.</p>
       <div class="flex flex-wrap justify-center gap-2 text-sm">
-        <a href="/?category=all" class="px-4 py-2 rounded-full <%= currentCategory === 'all' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Todos</a>
-        <a href="/?category=sabonetes" class="px-4 py-2 rounded-full <%= currentCategory === 'sabonetes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Sabonetes</a>
-        <a href="/?category=bodysplash" class="px-4 py-2 rounded-full <%= currentCategory === 'bodysplash' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Body Splash</a>
-        <a href="/?category=liquido" class="px-4 py-2 rounded-full <%= currentCategory === 'liquido' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Sabonete Líquido</a>
-        <a href="/?category=desodorantes" class="px-4 py-2 rounded-full <%= currentCategory === 'desodorantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Desodorantes</a>
-        <a href="/?category=hidratantes" class="px-4 py-2 rounded-full <%= currentCategory === 'hidratantes' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Hidratantes</a>
-        <a href="/?category=aguas" class="px-4 py-2 rounded-full <%= currentCategory === 'aguas' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Águas</a>
-        <a href="/?category=perfumaria" class="px-4 py-2 rounded-full <%= currentCategory === 'perfumaria' ? 'bg-white text-orange-700 font-bold' : 'bg-orange-700/50 hover:bg-orange-700' %>">Perfumaria</a>
+        <a href="/?category=all" class="px-4 py-2 rounded-full transition <%= currentCategory === 'all' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Todos</a>
+        <a href="/?category=sabonetes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'sabonetes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonetes</a>
+        <a href="/?category=bodysplash" class="px-4 py-2 rounded-full transition <%= currentCategory === 'bodysplash' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Body Splash</a>
+        <a href="/?category=liquido" class="px-4 py-2 rounded-full transition <%= currentCategory === 'liquido' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonete Líquido</a>
+        <a href="/?category=desodorantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'desodorantes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Desodorantes</a>
+        <a href="/?category=hidratantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'hidratantes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Hidratantes</a>
+        <a href="/?category=aguas" class="px-4 py-2 rounded-full transition <%= currentCategory === 'aguas' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Águas</a>
+        <a href="/?category=perfumaria" class="px-4 py-2 rounded-full transition <%= currentCategory === 'perfumaria' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Perfumaria</a>
       </div>
     </div>
   </section>
@@ -47,30 +85,30 @@
   <main class="max-w-7xl mx-auto px-4 py-12">
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
       <% products.forEach(product => { %>
-        <div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+        <div class="bg-white rounded-2xl shadow-sm border border-amber-200/70 overflow-hidden flex flex-col justify-between hover:shadow-lg hover:border-red-300 transition">
           <div>
-            <div class="h-52 bg-white flex items-center justify-center overflow-hidden border-b border-slate-100">
+            <div class="relative h-52 bg-white flex items-center justify-center overflow-hidden border-b border-amber-100">
               <img src="<%= product.image %>" alt="<%= product.name %>" loading="lazy"
                    class="w-full h-full object-contain p-2"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-              <div class="hidden w-full h-full bg-slate-100 items-center justify-center text-slate-400">
-                <i class="fas fa-pump-soap text-5xl"></i>
+              <div class="hidden w-full h-full bg-red-50 items-center justify-center text-red-300">
+                <i class="fas fa-gift text-5xl"></i>
               </div>
             </div>
             <div class="p-5">
-              <span class="text-xs font-bold text-orange-600 uppercase tracking-wider"><%= product.category %></span>
-              <h2 class="text-lg font-semibold text-slate-900 mt-1 mb-2"><%= product.name %></h2>
+              <span class="inline-block text-xs font-bold text-red-700 bg-red-50 px-2.5 py-0.5 rounded-full uppercase tracking-wider border border-red-100"><%= product.category %></span>
+              <h2 class="text-lg font-semibold text-emerald-950 mt-2 mb-2"><%= product.name %></h2>
               <p class="text-slate-600 text-sm mb-4 line-clamp-2"><%= product.description %></p>
             </div>
           </div>
           <div class="p-5 pt-0 flex items-center justify-between">
             <div>
-              <span class="text-xl font-bold text-slate-900">R$ <%= product.price.toFixed(2).replace('.', ',') %></span>
+              <span class="text-xl font-bold text-emerald-950">R$ <%= product.price.toFixed(2).replace('.', ',') %></span>
               <p class="text-xs text-slate-500">Restam <%= product.stock %> un.</p>
             </div>
             <button onclick="addToCart('<%= product.id %>', '<%= product.name %>', <%= product.price %>, <%= product.stock %>)" 
-                    class="bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-orange-700 transition">
-              <i class="fas fa-plus mr-1"></i> Adicionar
+                    class="bg-red-700 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-red-800 transition shadow-sm">
+              <i class="fas fa-plus mr-1 text-amber-200"></i> Adicionar
             </button>
           </div>
         </div>
@@ -80,37 +118,38 @@
 
   <!-- Cart Modal -->
   <div id="cart-modal" class="fixed inset-0 bg-black/50 z-50 hidden flex justify-end">
-    <div class="bg-white w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl">
+    <div class="bg-[#fcf9f4] w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl border-l-4 border-amber-400">
       <div>
-        <div class="flex justify-between items-center border-b pb-4 mb-4">
-          <h2 class="text-xl font-bold text-slate-900"><i class="fas fa-shopping-bag mr-2 text-orange-600"></i> Sua Sacola</h2>
-          <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-600 text-xl"><i class="fas fa-times"></i></button>
+        <div class="flex justify-between items-center border-b border-amber-200 pb-4 mb-4">
+          <h2 class="text-xl font-bold text-emerald-950"><i class="fas fa-gift mr-2 text-red-700"></i> Sua Sacola de Natal</h2>
+          <button onclick="toggleCart()" class="text-slate-400 hover:text-red-700 text-xl"><i class="fas fa-times"></i></button>
         </div>
         <div id="cart-items" class="space-y-4 overflow-y-auto max-h-[60vh]">
           <!-- Itens injetados via JS -->
         </div>
       </div>
-      <div class="border-t pt-4">
+      <div class="border-t border-amber-200 pt-4">
         <div class="flex justify-between text-lg font-bold mb-4">
-          <span>Total:</span>
-          <span id="cart-total" class="text-orange-600">R$ 0,00</span>
+          <span class="text-emerald-950">Total:</span>
+          <span id="cart-total" class="text-red-700">R$ 0,00</span>
         </div>
         <div class="space-y-2">
           <p class="text-xs text-slate-500 text-center">Escolha para quem enviar seu pedido:</p>
-          <button onclick="checkoutWhatsApp('558588158843', 'Anna Beatriz')" class="w-full bg-emerald-600 text-white py-3 rounded-xl font-bold hover:bg-emerald-700 transition flex items-center justify-center shadow-lg shadow-emerald-600/20">
-            <i class="fab fa-whatsapp text-xl mr-2"></i> WhatsApp · Anna Beatriz
+          <button onclick="checkoutWhatsApp('558588158843', 'Anna Beatriz')" class="w-full bg-emerald-700 text-white py-3 rounded-xl font-bold hover:bg-emerald-800 transition flex items-center justify-center shadow-lg shadow-emerald-700/20">
+            <i class="fab fa-whatsapp text-xl mr-2 text-amber-200"></i> WhatsApp · Anna Beatriz
           </button>
-          <button onclick="checkoutWhatsApp('558588230332', 'Alessandra Fernandes')" class="w-full bg-emerald-700 text-white py-3 rounded-xl font-bold hover:bg-emerald-800 transition flex items-center justify-center shadow-lg shadow-emerald-700/20">
-            <i class="fab fa-whatsapp text-xl mr-2"></i> WhatsApp · Alessandra Fernandes
+          <button onclick="checkoutWhatsApp('558588230332', 'Alessandra Fernandes')" class="w-full bg-emerald-800 text-white py-3 rounded-xl font-bold hover:bg-emerald-900 transition flex items-center justify-center shadow-lg shadow-emerald-800/20">
+            <i class="fab fa-whatsapp text-xl mr-2 text-amber-200"></i> WhatsApp · Alessandra Fernandes
           </button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer class="bg-white border-t py-6 text-center text-sm text-slate-500 mt-12">
-    <p>Vitrine Natura &amp; Cia · Catálogo &amp; Pedidos Online</p>
+  <!-- Footer Natalino -->
+  <footer class="bg-emerald-950 border-t-4 border-amber-400 py-8 text-center text-sm text-amber-100 mt-12">
+    <p class="font-semibold text-amber-300 mb-1"><i class="fas fa-star mr-1"></i> Feliz Natal e Boas Festas! <i class="fas fa-star ml-1"></i></p>
+    <p class="text-emerald-200/80">Vitrine Natura &amp; Cia &middot; Catálogo &amp; Pedidos Online</p>
   </footer>
 
   <script>
