@@ -3,79 +3,78 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vitrine Natura &amp; Cia · Especial de Natal</title>
+  <title>Vitrine Natura &amp; Cia · Fim de Ano &amp; Amigo Secreto</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
-    @keyframes snow-fall {
-      0% { transform: translateY(-10px) translateX(0); opacity: 0; }
-      10% { opacity: 0.85; }
-      90% { opacity: 0.85; }
-      100% { transform: translateY(340px) translateX(18px); opacity: 0; }
+    @keyframes sparkle-float {
+      0% { transform: translateY(8px) scale(0.8); opacity: 0; }
+      25% { opacity: 0.9; }
+      75% { opacity: 0.85; }
+      100% { transform: translateY(-28px) scale(1.15); opacity: 0; }
     }
-    .snowflake {
+    .sparkle {
       position: absolute;
-      top: -12px;
-      color: rgba(255, 255, 255, 0.75);
+      color: rgba(253, 230, 138, 0.85);
       pointer-events: none;
       user-select: none;
-      animation: snow-fall linear infinite;
+      animation: sparkle-float ease-in-out infinite;
     }
   </style>
 </head>
-<body class="bg-[#fcf9f4] text-slate-800 font-sans">
+<body class="bg-[#fcfaf5] text-slate-800 font-sans">
 
-  <!-- Faixa Natalina -->
-  <div class="bg-emerald-950 text-amber-200 text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide border-b border-amber-400/40">
-    <i class="fas fa-holly-berry mr-1 text-red-400"></i>
-    Especial de Natal &middot; Presenteie quem voc&ecirc; ama e finalize pelo WhatsApp
-    <i class="fas fa-star ml-1 text-amber-300"></i>
+  <!-- Faixa Fim de Ano / Amigo Secreto -->
+  <div class="bg-[#0b1426] text-amber-200 text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide border-b border-amber-400/40">
+    <i class="fas fa-gift mr-1 text-amber-300"></i>
+    Especial de Fim de Ano &middot; Presentes perfeitos para o seu Amigo Secreto &mdash; pe&ccedil;a pelo WhatsApp
+    <i class="fas fa-sparkles ml-1 text-amber-300"></i>
   </div>
 
   <!-- Header -->
   <header class="bg-white/95 backdrop-blur shadow-sm border-b border-amber-200/70 sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
       <div class="flex items-center space-x-2">
-        <span class="bg-gradient-to-r from-red-800 to-red-700 text-amber-200 font-bold px-3 py-1 rounded-full text-lg shadow-sm border border-amber-300/40">
-          <i class="fas fa-gift mr-1"></i>Vitrine
+        <span class="bg-gradient-to-r from-slate-900 to-indigo-950 text-amber-200 font-bold px-3 py-1 rounded-full text-lg shadow-sm border border-amber-300/50">
+          <i class="fas fa-gift mr-1 text-amber-300"></i>Vitrine
         </span>
-        <span class="text-xl font-semibold tracking-tight text-emerald-950">Natura &amp; Cia</span>
+        <span class="text-xl font-semibold tracking-tight text-slate-900">Natura &amp; Cia</span>
       </div>
       <div class="flex items-center space-x-4">
-        <button onclick="toggleCart()" class="relative bg-red-700 text-white px-4 py-2 rounded-full font-medium hover:bg-red-800 transition flex items-center shadow-sm border border-amber-300/40">
-          <i class="fas fa-shopping-bag mr-2 text-amber-200"></i> Sacola <span id="cart-count" class="ml-2 bg-amber-300 text-red-950 font-bold px-2 py-0.5 rounded-full text-xs">0</span>
+        <button onclick="toggleCart()" class="relative bg-slate-900 text-white px-4 py-2 rounded-full font-medium hover:bg-indigo-950 transition flex items-center shadow-sm border border-amber-300/50">
+          <i class="fas fa-shopping-bag mr-2 text-amber-300"></i> Sacola <span id="cart-count" class="ml-2 bg-amber-300 text-slate-950 font-bold px-2 py-0.5 rounded-full text-xs">0</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section Natalino -->
-  <section class="relative overflow-hidden bg-gradient-to-br from-red-900 via-red-800 to-emerald-950 text-white py-14 px-4 text-center border-b-4 border-amber-400">
-    <!-- Flocos decorativos leves -->
-    <span class="snowflake text-sm" style="left:6%; animation-duration:9s; animation-delay:0s;">❄</span>
-    <span class="snowflake text-xs" style="left:16%; animation-duration:12s; animation-delay:2s;">✦</span>
-    <span class="snowflake text-base" style="left:28%; animation-duration:10s; animation-delay:1s;">❄</span>
-    <span class="snowflake text-xs" style="left:42%; animation-duration:13s; animation-delay:3s;">❄</span>
-    <span class="snowflake text-sm" style="left:58%; animation-duration:11s; animation-delay:0.5s;">✦</span>
-    <span class="snowflake text-base" style="left:72%; animation-duration:9.5s; animation-delay:2.5s;">❄</span>
-    <span class="snowflake text-xs" style="left:84%; animation-duration:12.5s; animation-delay:1.5s;">❄</span>
-    <span class="snowflake text-sm" style="left:93%; animation-duration:10.5s; animation-delay:4s;">✦</span>
+  <!-- Hero Section Fim de Ano & Amigo Secreto -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#0b1426] via-[#162447] to-[#262040] text-white py-14 px-4 text-center border-b-4 border-amber-400">
+    <!-- Brilhos dourados decorativos -->
+    <span class="sparkle text-sm" style="left:6%; top:28%; animation-duration:4.5s; animation-delay:0s;">✦</span>
+    <span class="sparkle text-xs" style="left:15%; top:65%; animation-duration:5.5s; animation-delay:1.2s;">✧</span>
+    <span class="sparkle text-base" style="left:26%; top:22%; animation-duration:4.8s; animation-delay:0.6s;">✦</span>
+    <span class="sparkle text-xs" style="left:39%; top:76%; animation-duration:6s; animation-delay:2s;">✦</span>
+    <span class="sparkle text-sm" style="left:61%; top:72%; animation-duration:5s; animation-delay:0.8s;">✧</span>
+    <span class="sparkle text-base" style="left:74%; top:20%; animation-duration:4.2s; animation-delay:1.5s;">✦</span>
+    <span class="sparkle text-xs" style="left:85%; top:60%; animation-duration:5.8s; animation-delay:0.4s;">✦</span>
+    <span class="sparkle text-sm" style="left:92%; top:26%; animation-duration:4.6s; animation-delay:2.2s;">✧</span>
 
     <div class="relative z-10 max-w-3xl mx-auto">
-      <div class="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/50 text-amber-200 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
-        <i class="fas fa-tree text-emerald-300"></i> Edição Especial de Natal <i class="fas fa-star text-amber-300"></i>
+      <div class="inline-flex items-center gap-2 bg-amber-300/15 border border-amber-300/60 text-amber-200 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
+        <i class="fas fa-star text-amber-300"></i> Especial de Fim de Ano &middot; Amigo Secreto <i class="fas fa-star text-amber-300"></i>
       </div>
-      <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Vitrine Natura &amp; Cia</h1>
-      <p class="text-lg text-amber-50/90 mb-7">Monte sua sacola de presentes de Natal com produtos Natura e envie seu pedido diretamente pelo WhatsApp.</p>
+      <h1 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Presentes para o seu Amigo Secreto</h1>
+      <p class="text-lg text-amber-50/90 mb-7">Surpreenda na troca de fim de ano com op&ccedil;&otilde;es a pronta-entrega a partir de R$ 29,90 &mdash; de lembrancinhas a perfumaria. Monte sua sacola e envie pelo WhatsApp.</p>
       <div class="flex flex-wrap justify-center gap-2 text-sm">
-        <a href="/?category=all" class="px-4 py-2 rounded-full transition <%= currentCategory === 'all' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Todos</a>
-        <a href="/?category=sabonetes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'sabonetes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonetes</a>
-        <a href="/?category=bodysplash" class="px-4 py-2 rounded-full transition <%= currentCategory === 'bodysplash' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Body Splash</a>
-        <a href="/?category=liquido" class="px-4 py-2 rounded-full transition <%= currentCategory === 'liquido' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonete Líquido</a>
-        <a href="/?category=desodorantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'desodorantes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Desodorantes</a>
-        <a href="/?category=hidratantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'hidratantes' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Hidratantes</a>
-        <a href="/?category=aguas" class="px-4 py-2 rounded-full transition <%= currentCategory === 'aguas' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Águas</a>
-        <a href="/?category=perfumaria" class="px-4 py-2 rounded-full transition <%= currentCategory === 'perfumaria' ? 'bg-amber-300 text-red-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Perfumaria</a>
+        <a href="/?category=all" class="px-4 py-2 rounded-full transition <%= currentCategory === 'all' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Todos</a>
+        <a href="/?category=sabonetes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'sabonetes' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonetes</a>
+        <a href="/?category=bodysplash" class="px-4 py-2 rounded-full transition <%= currentCategory === 'bodysplash' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Body Splash</a>
+        <a href="/?category=liquido" class="px-4 py-2 rounded-full transition <%= currentCategory === 'liquido' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Sabonete Líquido</a>
+        <a href="/?category=desodorantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'desodorantes' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Desodorantes</a>
+        <a href="/?category=hidratantes" class="px-4 py-2 rounded-full transition <%= currentCategory === 'hidratantes' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Hidratantes</a>
+        <a href="/?category=aguas" class="px-4 py-2 rounded-full transition <%= currentCategory === 'aguas' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Águas</a>
+        <a href="/?category=perfumaria" class="px-4 py-2 rounded-full transition <%= currentCategory === 'perfumaria' ? 'bg-amber-300 text-slate-950 font-bold shadow' : 'bg-white/10 text-amber-50 border border-white/20 hover:bg-white/20' %>">Perfumaria</a>
       </div>
     </div>
   </section>
@@ -247,7 +246,7 @@
     <div class="bg-[#fcf9f4] w-full max-w-md h-full p-6 flex flex-col justify-between shadow-2xl border-l-4 border-amber-400">
       <div>
         <div class="flex justify-between items-center border-b border-amber-200 pb-4 mb-4">
-          <h2 class="text-xl font-bold text-emerald-950"><i class="fas fa-gift mr-2 text-red-700"></i> Sua Sacola de Natal</h2>
+          <h2 class="text-xl font-bold text-slate-900"><i class="fas fa-gift mr-2 text-amber-500"></i> Sua Sacola de Presentes</h2>
           <button onclick="toggleCart()" class="text-slate-400 hover:text-red-700 text-xl"><i class="fas fa-times"></i></button>
         </div>
         <div id="cart-items" class="space-y-4 overflow-y-auto max-h-[60vh]">
@@ -272,10 +271,10 @@
     </div>
   </div>
 
-  <!-- Footer Natalino -->
-  <footer class="bg-emerald-950 border-t-4 border-amber-400 py-8 text-center text-sm text-amber-100 mt-12">
-    <p class="font-semibold text-amber-300 mb-1"><i class="fas fa-star mr-1"></i> Feliz Natal e Boas Festas! <i class="fas fa-star ml-1"></i></p>
-    <p class="text-emerald-200/80">Vitrine Natura &amp; Cia &middot; Catálogo &amp; Pedidos Online</p>
+  <!-- Footer Fim de Ano -->
+  <footer class="bg-[#0b1426] border-t-4 border-amber-400 py-8 text-center text-sm text-amber-100 mt-12">
+    <p class="font-semibold text-amber-300 mb-1"><i class="fas fa-star mr-1"></i> Boas Festas e Feliz Ano Novo! <i class="fas fa-star ml-1"></i></p>
+    <p class="text-slate-300/80">Vitrine Natura &amp; Cia &middot; Presentes de Amigo Secreto &amp; Pedidos Online</p>
   </footer>
 
   <script>
